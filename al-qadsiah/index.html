@@ -13,10 +13,10 @@
     <script src="../theme.js"></script>
     <link rel="stylesheet" href="../buttons.css">
     <link rel="stylesheet" href="../styles.css">
-    <link rel="stylesheet" href="../case-study.css">
+    <link rel="stylesheet" href="al-qadsiah.css">
 
-    <!-- Load the first slide immediately -->
     <link rel="preload" as="image" href="1.webp">
+    <link rel="preload" as="font" href="../bloodmoon/assets/jakarta.ttf" type="font/ttf" crossorigin>
 </head>
 
 
@@ -30,7 +30,7 @@
 
         <div
             class="logo-hover"
-            onclick="window.location.href='../'"
+            onclick="window.location.href='../index.html'"
         >
             <img class="logo logo-black" src="../Logo.svg" alt="Imad Logo">
             <img class="logo logo-yellow" src="../Logo-yellow.svg" alt="">
@@ -96,7 +96,7 @@
                 class="logo"
                 src="../Logo.svg"
                 alt="Imad Logo"
-                onclick="window.location.href='../'"
+                onclick="window.location.href='../index.html'"
             >
 
             <button
@@ -161,165 +161,161 @@
          CASE STUDY
          ========================= -->
 
-    <main class="case-study">
+    <main class="study" id="al-qadsiah">
+      <nav class="study-index" aria-label="Case study sections">
+        <a href="#overview" aria-current="location">Overview</a>
+        <a href="#desktop">Desktop Pages</a>
+        <a href="#voting">Voting &amp; Quizzes</a>
+        <a href="#mobile">Mobile Web &amp; App</a>
+        <a href="#reflection">Reflection</a>
+      </nav>
 
+      <header>
+        <h1 class="study-cover">
+          <img src="1.webp" width="1920" height="1080" alt="Al Qadsiah" fetchpriority="high">
+        </h1>
+        <div class="study-info">
+          <dl>
+            <div><dt>Role</dt><dd>UX/UI Designer</dd></div>
+            <div><dt>Company</dt><dd>iSolution</dd></div>
+          </dl>
+        </div>
+      </header>
 
-        <!-- Slide 1 -->
+      <section id="overview">
+        <div class="study-label">Overview</div>
+        <h2>Completing desktop pages and adapting the site for mobile web and app</h2>
+        <p>At iSolution, I joined the Al Qadsiah project after most of the desktop design was done. I completed player and management pages using the supplied content and existing layouts, and designed player-of-the-match voting and quizzes.</p>
+        <p>I then adapted the whole site for mobile web and the app, including separate navigation systems, with review from the design lead.</p>
+        <div class="study-media player-profiles">
+          <figure>
+            <a class="study-zoom study-screen" href="assets/player-desktop.webp" aria-label="Enlarge: Desktop player profile with statistics and news">
+              <img src="assets/player-desktop.webp" width="1512" height="1080" alt="Desktop player profile with statistics and news" loading="lazy" decoding="async">
+            </a>
+          </figure>
+          <figure>
+            <a class="study-zoom study-screen phone" href="assets/player-mobile.webp" aria-label="Enlarge: App player profile with statistics and bottom navigation">
+              <img src="assets/player-mobile.webp" width="402" height="874" alt="App player profile with statistics and bottom navigation" loading="lazy" decoding="async">
+            </a>
+          </figure>
+        </div>
+      </section>
 
-        <section class="case-study-slide-wrap">
+      <section id="desktop">
+        <div class="study-label">Desktop Pages</div>
+        <h2>Completing player and management pages with real content</h2>
+        <p>I worked from scratch &amp; from existing layouts to complete:</p>
+        <ul>
+          <li>Player cards</li>
+          <li>Team pages</li>
+          <li>Individual player pages</li>
+          <li>Board member page</li>
+          <li>Executive management page</li>
+          <li>Former players page</li>
+          <li>Partnerships page</li>
+        </ul>
+        <p>I filled in the supplied content and data while keeping the established design consistent.</p>
+        <div class="study-media desktop-pages">
+          <figure>
+            <a class="study-zoom study-screen" href="assets/board-members.webp" aria-label="Enlarge: Board members and chairman’s message">
+              <img src="assets/board-members.webp" width="1512" height="1080" alt="Board members and chairman’s message" loading="lazy" decoding="async">
+            </a>
+          </figure>
+          <figure>
+            <a class="study-zoom study-screen" href="assets/executive-management.webp" aria-label="Enlarge: Executive management directory">
+              <img src="assets/executive-management.webp" width="1512" height="1080" alt="Executive management directory" loading="lazy" decoding="async">
+            </a>
+          </figure>
+          <figure>
+            <a class="study-zoom study-screen" href="assets/team-women.webp" aria-label="Enlarge: Women’s team roster grouped by position">
+              <img src="assets/team-women.webp" width="1512" height="1080" alt="Women’s team roster grouped by position" loading="lazy" decoding="async">
+            </a>
+          </figure>
+        </div>
+        <p class="study-note">Shown here are examples of the pages I completed within the team’s existing desktop design.</p>
+      </section>
 
-            <img
-                class="case-study-slide"
-                src="1.webp"
-                alt="Al Qadsiah case study cover"
-                fetchpriority="high"
-            >
+      <section id="voting">
+        <div class="study-label">Voting &amp; Quizzes</div>
+        <h2>Designing voting and quiz interactions within the existing brand</h2>
+        <p>I created voting and quiz components using content provided by the client, keeping the existing brand identity.</p>
+        <p>I designed their selection and result states, then revised the work after the design lead’s review.</p>
+        <p>The player-of-the-match voting was also placed within the match-page design.</p>
+        <div class="study-media voting-pair">
+          <figure>
+            <a class="study-zoom" href="assets/components.webp" aria-label="Enlarge: Voting and quiz components with selection and result states">
+              <img src="assets/components.webp" width="4165" height="2688" alt="Voting and quiz components with selection and result states" loading="lazy" decoding="async">
+            </a>
+          </figure>
+          <figure>
+            <a class="study-zoom study-screen" href="assets/match-voting.webp" aria-label="Enlarge: Player-of-the-match voting on the match page">
+              <img src="assets/match-voting.webp" width="1512" height="1080" alt="Player-of-the-match voting on the match page" loading="lazy" decoding="async">
+            </a>
+          </figure>
+        </div>
+        <p class="study-note">Built as reusable components and variants in Figma.</p>
+      </section>
 
-        </section>
+      <section id="mobile">
+        <div class="study-label">Mobile Web &amp; App</div>
+        <h2>Adapting the whole site with separate navigation for mobile web and app</h2>
+        <p>I adapted the entire desktop site for mobile web and the app, and created quiz and poll pages that were missing from the desktop designs. Most pages were shared between the two versions, while I designed a header menu for mobile web and bottom navigation with a More menu for the app.</p>
+        <p>The desktop file was the largest I had worked with, with current designs mixed among old versions, unused pages, and components. Finding what to use was a challenge in itself, before I could even start adapting it for mobile.</p>
+        <div class="study-media phones">
+          <figure>
+            <a class="study-zoom study-screen phone" href="assets/quiz-mobile.webp" aria-label="Enlarge: Quiz page with mobile web header navigation">
+              <img src="assets/quiz-mobile.webp" width="402" height="874" alt="Quiz page with mobile web header navigation" loading="lazy" decoding="async">
+            </a>
+            <figcaption>Mobile web</figcaption>
+          </figure>
+          <figure>
+            <a class="study-zoom study-screen phone" href="assets/partnerships-mobile.webp" aria-label="Enlarge: Partnerships page with app bottom navigation">
+              <img src="assets/partnerships-mobile.webp" width="402" height="874" alt="Partnerships page with app bottom navigation" loading="lazy" decoding="async">
+            </a>
+            <figcaption>App</figcaption>
+          </figure>
+          <figure>
+            <a class="study-zoom study-screen phone" href="assets/app-menu.webp" aria-label="Enlarge: Expanded More menu in the app">
+              <img src="assets/app-menu.webp" width="402" height="824" alt="Expanded More menu in the app" loading="lazy" decoding="async">
+            </a>
+            <figcaption>App Menu</figcaption>
+          </figure>
+        </div>
+      </section>
 
+      <section id="reflection">
+        <div class="study-label">Reflection</div>
+        <h2>What I would carry into the next team project</h2>
+        <h3>File organization affects delivery</h3>
+        <p>Current designs were mixed with old versions and unused components, making the adaptation harder under tight deadlines. Next time, I would establish a clear set of current designs before starting.</p>
+        <h3>Mobile adaptation goes beyond resizing</h3>
+        <p>The content was mostly shared, but mobile web and the app needed separate navigation and missing quiz and poll pages. Adapting the site meant addressing those gaps too.</p>
+        <h3>Know what to preserve and what to decide</h3>
+        <p>Some tasks meant completing existing layouts; others required my own design decisions. Joining an ongoing project meant understanding that distinction and keeping my additions consistent with the team’s work.</p>
+      </section>
 
-
-        <!-- Slide 2 -->
-
-        <section class="case-study-slide-wrap">
-
-            <img
-                class="case-study-slide"
-                src="2.webp"
-                alt="Al Qadsiah case study"
-                loading="lazy"
-                decoding="async"
-            >
-
-        </section>
-
-
-
-        <!-- Slide 3 -->
-
-        <section class="case-study-slide-wrap">
-
-            <img
-                class="case-study-slide"
-                src="3.webp"
-                alt="Al Qadsiah case study"
-                loading="lazy"
-                decoding="async"
-            >
-
-        </section>
-
-
-
-        <!-- Slide 4 -->
-
-        <section class="case-study-slide-wrap">
-
-            <img
-                class="case-study-slide"
-                src="4.webp"
-                alt="Al Qadsiah case study"
-                loading="lazy"
-                decoding="async"
-            >
-
-        </section>
-
-
-
-        <!-- Slide 5 -->
-
-        <section class="case-study-slide-wrap">
-
-            <img
-                class="case-study-slide"
-                src="5.webp"
-                alt="Al Qadsiah case study"
-                loading="lazy"
-                decoding="async"
-            >
-
-        </section>
-
-
-
-        <!-- Slide 6 -->
-
-        <section class="case-study-slide-wrap">
-
-            <img
-                class="case-study-slide"
-                src="6.webp"
-                alt="Al Qadsiah case study"
-                loading="lazy"
-                decoding="async"
-            >
-
-        </section>
-
-
+      <div class="study-end">
+        <a
+          class="study-link"
+          href="../Al_Qadsiah_Case_Study.pdf"
+          target="_blank"
+          rel="noopener"
+        >
+          View PDF presentation <span aria-hidden="true">↗</span>
+        </a>
+        <a class="study-link" href="#al-qadsiah">Back to top <span aria-hidden="true">↑</span></a>
+      </div>
     </main>
 
-    <div class="case-study-actions">
-    
-        <a
-            class="light-mid case-study-download"
-            href="../Al_Qadsiah_Case_Study.pdf"
-            download
-        >
-            Download Case Study
-    
-            <svg
-                class="download-icon"
-                width="16"
-                height="16"
-                viewBox="0 0 16 16"
-                fill="none"
-                aria-hidden="true"
-            >
-                <path
-                    d="M8 2V11M4.5 7.5L8 11L11.5 7.5M3 14H13"
-                    stroke="currentColor"
-                    stroke-width="1.7"
-                    stroke-linecap="round"
-                    stroke-linejoin="round"
-                />
-            </svg>
-        </a>
-    
-        <button
-            class="black-mid scroll-top-inline"
-            id="scrollTopButton"
-            aria-label="Back to top"
-        >
-            <svg
-                class="scroll-top-icon"
-                viewBox="0 0 16 16"
-                fill="none"
-                aria-hidden="true"
-            >
-                <path
-                    d="M4 9L8 5L12 9"
-                    stroke="currentColor"
-                    stroke-width="1.7"
-                    stroke-linecap="round"
-                    stroke-linejoin="round"
-                />
-                <path
-                    d="M4 13L8 9L12 13"
-                    stroke="currentColor"
-                    stroke-width="1.7"
-                    stroke-linecap="round"
-                    stroke-linejoin="round"
-                />
-            </svg>
-        </button>
-    
-    </div>
-
-    <!-- =========================
-         FOOTER
-         ========================= -->
+    <dialog class="study-viewer" aria-label="Screen preview">
+      <div class="viewer-tools">
+        <button type="button" class="viewer-size" aria-pressed="false">Zoom in</button>
+        <button type="button" class="viewer-close" aria-label="Close preview" autofocus>×</button>
+      </div>
+      <div class="viewer-area" tabindex="0" aria-label="Preview image">
+        <img alt="">
+      </div>
+    </dialog>
 
     <footer class="site-footer">
       <span class="footer-name">Imad Al Deen Abu Alfa</span>
@@ -433,199 +429,9 @@
         );
 
     </script>
-
-
-
-    <!-- =========================
-         FOOTER SPARKLES
-         ========================= -->
-
-    <script>
-
-        const footerSparkleContainer =
-            document.querySelector('.footer-sparkles');
-
-
-        if (footerSparkleContainer) {
-
-            const footerSparkleCount = 20;
-
-
-            for (
-                let i = 0;
-                i < footerSparkleCount;
-                i++
-            ) {
-
-                const sparkle =
-                    document.createElement('span');
-
-
-                sparkle.classList.add(
-                    'hero-sparkle'
-                );
-
-
-                const size =
-                    Math.random() * 2 + 1.5;
-
-                const x =
-                    Math.random() * 100;
-
-                const duration =
-                    Math.random() * 8 + 9;
-
-                const delay =
-                    Math.random() * -15;
-
-                const drift =
-                    Math.random() * 100 - 50;
-
-                const opacity =
-                    Math.random() * 0.35 + 0.2;
-
-
-                sparkle.style.setProperty(
-                    '--size',
-                    `${size}px`
-                );
-
-                sparkle.style.setProperty(
-                    '--x',
-                    `${x}%`
-                );
-
-                sparkle.style.setProperty(
-                    '--duration',
-                    `${duration}s`
-                );
-
-                sparkle.style.setProperty(
-                    '--delay',
-                    `${delay}s`
-                );
-
-                sparkle.style.setProperty(
-                    '--drift',
-                    `${drift}px`
-                );
-
-                sparkle.style.setProperty(
-                    '--opacity',
-                    opacity
-                );
-
-
-                footerSparkleContainer.appendChild(
-                    sparkle
-                );
-
-            }
-
-        }
-
-    </script>
-
-
-
-    <!-- Existing site scripts -->
-
     <script src="../cursor.js"></script>
     <script src="../email-copy.js"></script>
-
-
-
-    <!-- =========================
-         REVEAL ANIMATION
-         ========================= -->
-
-    <script>
-
-        const revealEls =
-            document.querySelectorAll('.reveal');
-
-
-        if ('IntersectionObserver' in window) {
-
-            const revealObserver =
-                new IntersectionObserver(
-
-                    (entries) => {
-
-                        entries.forEach(
-                            (entry, i) => {
-
-                                if (
-                                    entry.isIntersecting
-                                ) {
-
-                                    entry.target.style.transitionDelay =
-                                        (i % 3) * 60 + 'ms';
-
-                                    entry.target.classList.add(
-                                        'in-view'
-                                    );
-
-                                    revealObserver.unobserve(
-                                        entry.target
-                                    );
-
-                                }
-
-                            }
-                        );
-
-                    },
-
-                    {
-                        threshold: 0.12,
-                        rootMargin:
-                            '0px 0px -60px 0px'
-                    }
-
-                );
-
-
-            revealEls.forEach(
-                el =>
-                    revealObserver.observe(el)
-            );
-
-        }
-
-        else {
-
-            revealEls.forEach(
-                el =>
-                    el.classList.add('in-view')
-            );
-
-        }
-
-    </script>
-
-    <!-- =========================
-         SCROLL TO TOP BUTTON
-         ========================= -->
-    <script>
-        const scrollTopButton =
-            document.getElementById('scrollTopButton');
-    
-        const firstSlide =
-            document.querySelector('.case-study-slide-wrap');
-    
-        scrollTopButton.addEventListener('click', () => {
-    
-            firstSlide.scrollIntoView({
-                behavior: 'smooth',
-                block: 'start'
-            });
-    
-        });
-    </script>
-
     <script src="../button-hover.js"></script>
-
+    <script src="al-qadsiah.js"></script>
 </body>
-
 </html>

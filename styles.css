@@ -1605,3 +1605,9 @@ html[data-theme="dark"] .theme-sun {
     transparent 71%
   );
 }
+
+/* Keep interface screenshots above the grain */
+.study .study-screen {
+  position: relative;
+  z-index: 2;
+}

@@ -13,10 +13,10 @@
     <script src="../theme.js"></script>
     <link rel="stylesheet" href="../buttons.css">
     <link rel="stylesheet" href="../styles.css">
-    <link rel="stylesheet" href="../case-study.css">
+    <link rel="stylesheet" href="qareb.css">
 
-    <!-- Load the first slide immediately -->
     <link rel="preload" as="image" href="1.webp">
+    <link rel="preload" as="font" href="../bloodmoon/assets/jakarta.ttf" type="font/ttf" crossorigin>
 </head>
 
 
@@ -30,7 +30,7 @@
 
         <div
             class="logo-hover"
-            onclick="window.location.href='../'"
+            onclick="window.location.href='../index.html'"
         >
             <img class="logo logo-black" src="../Logo.svg" alt="Imad Logo">
             <img class="logo logo-yellow" src="../Logo-yellow.svg" alt="">
@@ -156,247 +156,277 @@
         updateProgress();
       })();
     </script>
-
+    
     <!-- =========================
          CASE STUDY
          ========================= -->
 
-    <main class="case-study">
+    <main class="study" id="qareb">
+      <nav class="study-index" aria-label="Case study sections">
+        <a href="#overview" aria-current="location">Overview</a>
+        <a href="#filter">Original filter</a>
+        <a href="#explorations">Explorations</a>
+        <a href="#direction">Filter redesign</a>
+        <a href="#comparison">Product tools</a>
+        <a href="#bundles">Bundles</a>
+        <a href="#checkout">Checkout</a>
+        <a href="#mobile">Mobile</a>
+        <a href="#system">Design system</a>
+        <a href="#reflection">Reflection</a>
+      </nav>
+      <header>
+        <h1 class="study-cover">
+          <img src="1.webp" width="1920" height="1080" alt="Qareb" fetchpriority="high">
+        </h1>
+        <div class="study-info">
+          <dl>
+            <div><dt>Role</dt><dd>UX/UI Designer</dd></div>
+            <div><dt>Company</dt><dd>iSolution</dd></div>
+            <div><dt>Platforms</dt><dd>Desktop · Mobile Web · Mobile App</dd></div>
+          </dl>
+        </div>
+      </header>
 
+      <section id="overview">
+        <div class="study-label">{Project Overview}</div>
+        <h2>Designing across a growing marketplace</h2>
+        <p>Qareb is a Saudi e-commerce marketplace for fishing, diving and marine equipment. I worked on the product over an extended period, designing new features, redesigning existing experiences and adapting them across desktop, mobile web and app.</p>
+        <p>I usually received feature requirements from the Lead Designer, explored the interaction and visual direction, then refined the work through reviews with developers, managers, marketing and fishermen in Saudi Arabia and Egypt.</p>
+        <h3>Features I worked on:</h3>
+        <ul class="features">
+          <li>Filtering</li>
+          <li>Product Compatibility</li>
+          <li>Product Comparison</li>
+          <li>Bundle Creation</li>
+          <li>Checkout</li>
+          <li>Mobile Web &amp; App</li>
+          <li>Product Pages</li>
+          <li>Design System</li>
+          <li>Item Cards</li>
+        </ul>
+      </section>
 
-        <!-- Slide 1 -->
+      <section id="filter">
+        <div class="study-label">{Define}</div>
+        <h2>The filter was trying to do too much</h2>
+        <p>The old filtering experience kept adding more layers as users selected categories and specifications. Multiple product groups could appear at once, while deeper filters created more rows and took up valuable space.</p>
+        <ul>
+          <li>Multiple categories created more visible layers</li>
+          <li>Nested specifications made scanning harder</li>
+          <li>Too much information appeared at once</li>
+        </ul>
+        <div class="study-media">
+          <figure>
+            <a class="study-zoom study-screen" href="assets/filter-original.webp" aria-label="Enlarge: Old filter, mixed item display">
+              <img src="assets/filter-original.webp" width="1440" height="1024" alt="Old filter, mixed item display" loading="lazy" decoding="async">
+            </a>
+            <figcaption>Old filter, mixed item display</figcaption>
+          </figure>
+        </div>
+      </section>
 
-        <section class="case-study-slide-wrap">
+      <section id="explorations">
+        <div class="study-label">{Ideation}</div>
+        <h2>I explored different ways to organize the filter</h2>
+        <div class="study-media explorations">
+          <figure>
+            <a class="study-zoom study-screen" href="assets/filter-one-at-a-time.webp" aria-label="Enlarge: One-at-a-time">
+              <img src="assets/filter-one-at-a-time.webp" width="1440" height="1024" alt="One-at-a-time" loading="lazy" decoding="async">
+            </a>
+            <figcaption><strong>One-at-a-time</strong> Showing one category at a time reduced clutter and moved the experience toward a simpler structure.</figcaption>
+          </figure>
+          <figure>
+            <a class="study-zoom study-screen" href="assets/filter-rows.webp" aria-label="Enlarge: Row Display">
+              <img src="assets/filter-rows.webp" width="1440" height="1024" alt="Row Display" loading="lazy" decoding="async">
+            </a>
+            <figcaption><strong>Row Display</strong> Categories were stacked in rows, giving products more space but making the page longer and still visually heavy.</figcaption>
+          </figure>
+          <figure>
+            <a class="study-zoom study-screen" href="assets/filter-columns.webp" aria-label="Enlarge: Column Display">
+              <img src="assets/filter-columns.webp" width="1439" height="1024" alt="Column Display" loading="lazy" decoding="async">
+            </a>
+            <figcaption><strong>Column Display</strong> Up to three categories were separated into columns, but each product area became too narrow.</figcaption>
+          </figure>
+        </div>
+        <p class="study-note">Changing the layout helped, but the bigger issue was how much information the filter was trying to show at once.</p>
+      </section>
 
-            <img
-                class="case-study-slide"
-                src="1.webp"
-                alt="Qareb case study cover"
-                fetchpriority="high"
-            >
+      <section id="direction">
+        <div class="study-label">{Design Direction}</div>
+        <h2>The solution was to show less at once</h2>
+        <p>After exploring different layouts, I proposed keeping up to three categories selected while showing only one category’s products at a time. Deeper specifications moved into controlled filters instead of creating more rows.</p>
+        <p>The old filtering model was later dropped. I also worked on the new Filter by Category direction, which continued the move toward a cleaner and more focused experience similar to the proposal I made.</p>
+        <div class="study-media paired">
+          <figure>
+            <a class="study-zoom study-screen" href="assets/filter-proposal.webp" aria-label="Enlarge: My proposal">
+              <img src="assets/filter-proposal.webp" width="1440" height="1024" alt="My proposal" loading="lazy" decoding="async">
+            </a>
+            <figcaption><strong>My proposal</strong> Multiple categories could stay selected without displaying everything together.</figcaption>
+          </figure>
+          <figure>
+            <a class="study-zoom study-screen" href="assets/filter-by-category.webp" aria-label="Enlarge: Filter by Category">
+              <img src="assets/filter-by-category.webp" width="1440" height="1024" alt="Filter by Category" loading="lazy" decoding="async">
+            </a>
+            <figcaption><strong>Filter by Category</strong> A later, cleaner filtering direction built around the same simpler approach.</figcaption>
+          </figure>
+        </div>
+      </section>
 
-        </section>
+      <section id="comparison">
+        <div class="study-label">{Design Decision}</div>
+        <h2>Two questions, one familiar pattern</h2>
+        <p>Fishermen involved in the project wanted two things:</p>
+        <ul>
+          <li><strong>Comparison:</strong> “Which product is better for me?”</li>
+          <li><strong>Compatibility:</strong> “Will these products work together?”</li>
+        </ul>
+        <p>I designed both around the same three-column structure, allowing users to switch products while keeping detailed specifications easy to compare.</p>
+        <div class="study-media paired">
+          <figure>
+            <a class="study-zoom study-screen" href="assets/comparison-desktop.webp" aria-label="Enlarge: Comparison">
+              <img src="assets/comparison-desktop.webp" width="1440" height="1024" alt="Comparison" loading="lazy" decoding="async">
+            </a>
+            <figcaption><strong>Comparison</strong> Compare up to three products of the same type.</figcaption>
+          </figure>
+          <figure>
+            <a class="study-zoom study-screen" href="assets/compatibility-desktop.webp" aria-label="Enlarge: Compatibility">
+              <img src="assets/compatibility-desktop.webp" width="1440" height="1024" alt="Compatibility" loading="lazy" decoding="async">
+            </a>
+            <figcaption><strong>Compatibility</strong> Check whether different pieces of equipment work together.</figcaption>
+          </figure>
+        </div>
+        <p class="study-note">Different tasks, but one familiar interaction.</p>
+      </section>
 
+      <section id="bundles">
+        <div class="study-label">{Iteration}</div>
+        <h2>Bundle creation became cleaner over time</h2>
+        <p>Bundle creation was one of the first Qareb features I worked on. After spending more time on the product, I returned to it and simplified how bundle selection and product browsing worked together.</p>
+        <ul>
+          <li>Category selection stayed between the bundle box and item display.</li>
+          <li>A general filter was added above the product list.</li>
+          <li>Specific filters were added for each category.</li>
+          <li>Items inside the bundle were no longer separated by category.</li>
+        </ul>
+        <p>The later version also used newer item cards and a cleaner overall structure.</p>
+        <div class="study-media paired">
+          <figure>
+            <a class="study-zoom study-screen" href="assets/bundle-first.webp" aria-label="Enlarge: First design">
+              <img src="assets/bundle-first.webp" width="1440" height="890" alt="First design" loading="lazy" decoding="async">
+            </a>
+            <figcaption><strong>First design</strong> Only one item from each category could be selected, with category selection placed between the bundle box and the item display.</figcaption>
+          </figure>
+          <figure>
+            <a class="study-zoom study-screen" href="assets/bundle-later.webp" aria-label="Enlarge: Later design">
+              <img src="assets/bundle-later.webp" width="1440" height="810" alt="Later design" loading="lazy" decoding="async">
+            </a>
+            <figcaption><strong>Later design</strong> The later version kept category selection in place, but added clearer filtering, newer cards and a more flexible bundle summary.</figcaption>
+          </figure>
+        </div>
+      </section>
 
+      <section id="checkout">
+        <div class="study-label">{Flow Design}</div>
+        <h2>Keeping checkout easy to follow</h2>
+        <p>Mazen (my senior/lead designer) wanted the checkout to follow a clear linear structure, so users could always understand where they were in the process. I designed the full flow around that direction, with visible progress and the ability to return to earlier steps.</p>
+        <ol class="study-process" role="list" aria-label="Checkout steps">
+          <li>Cart</li>
+          <li>Address</li>
+          <li>Payment</li>
+          <li>Shipping</li>
+          <li>Summary</li>
+          <li>Order Status</li>
+        </ol>
+        <div class="study-media">
+          <figure>
+            <a class="study-zoom study-screen" href="assets/checkout-desktop.webp" aria-label="Enlarge: Checkout Summary">
+              <img src="assets/checkout-desktop.webp" width="1440" height="1024" alt="Checkout Summary" loading="lazy" decoding="async">
+            </a>
+            <figcaption>Checkout Summary</figcaption>
+          </figure>
+        </div>
+        <p class="study-note">A long checkout feels simpler when the next step is always clear.</p>
+      </section>
 
-        <!-- Slide 2 -->
+      <section id="mobile">
+        <div class="study-label">{Responsive Design}</div>
+        <h2>Designing for where users actually shop</h2>
+        <p>Mobile web and app were important to the fishermen involved in the project, so the desktop experiences also had to work on smaller screens. I adapted the same features and interactions while simplifying layouts where needed for mobile use.</p>
+        <p>The goal was to keep the same experience without forcing desktop layouts onto smaller screens.</p>
+        <div class="study-media phones">
+          <figure>
+            <a class="study-zoom study-screen" href="assets/comparison-mobile.webp" aria-label="Enlarge: Product Comparison">
+              <img src="assets/comparison-mobile.webp" width="430" height="932" alt="Product Comparison" loading="lazy" decoding="async">
+            </a>
+            <figcaption><strong>Product Comparison</strong> Mobile Web</figcaption>
+          </figure>
+          <figure>
+            <a class="study-zoom study-screen" href="assets/bundle-mobile.webp" aria-label="Enlarge: Bundle Creation">
+              <img src="assets/bundle-mobile.webp" width="443" height="939" alt="Bundle Creation" loading="lazy" decoding="async">
+            </a>
+            <figcaption><strong>Bundle Creation</strong> Mobile Web</figcaption>
+          </figure>
+          <figure>
+            <a class="study-zoom study-screen" href="assets/checkout-mobile.webp" aria-label="Enlarge: Order Checkout">
+              <img src="assets/checkout-mobile.webp" width="430" height="932" alt="Order Checkout" loading="lazy" decoding="async">
+            </a>
+            <figcaption><strong>Order Checkout</strong> Mobile App</figcaption>
+          </figure>
+        </div>
+      </section>
 
-        <section class="case-study-slide-wrap">
+      <section id="system">
+        <div class="study-label">{Design System}</div>
+        <h2>Qareb eventually needed a shared foundation</h2>
+        <p>As Qareb grew, item cards had to support more product states, promotions and actions. Toward the end of the project, I consolidated these into reusable desktop and mobile variants, alongside shared colors, buttons, fields and dropdowns.</p>
+        <p>The goal was to make new features easier to design consistently without rebuilding components across scattered files.</p>
+        <h3>One card, many states</h3>
+        <p>Default · Discount · Out of Stock · Gifts · Buy X Get Y Free · Combined states</p>
+        <div class="study-media">
+          <figure>
+            <a class="study-zoom" href="assets/card-system.webp" aria-label="Enlarge: Desktop &amp; mobile variants with different card actions and states">
+              <img src="assets/card-system.webp" width="3235" height="2504" alt="Desktop &amp; mobile variants with different card actions and states" loading="lazy" decoding="async">
+            </a>
+            <figcaption>Desktop &amp; mobile variants with different card actions and states</figcaption>
+          </figure>
+        </div>
+        <p class="study-note">Qareb taught me that simplifying a complex product is often about deciding when and how information should appear.</p>
+      </section>
 
-            <img
-                class="case-study-slide"
-                src="2.webp"
-                alt="Qareb case study"
-                loading="lazy"
-                decoding="async"
-            >
+      <section id="reflection">
+        <div class="study-label">{Reflection}</div>
+        <h2>What I learned from designing complexity</h2>
+        <p>Qareb was a long-running project that taught me how to work with complexity, stakeholder input and changing product requirements without treating every problem the same way.</p>
+        <h3>Internal Review</h3>
+        <p>Designs were regularly reviewed with the Lead Designer, developers, managers, marketing and fishermen involved in the project. Some directions, such as comparison and compatibility, were also directly reviewed and approved by fishermen.</p>
+        <h3>Outcome</h3>
+        <p>I worked across filtering, comparison, compatibility, bundles, checkout, mobile experiences and the design system. Not every design was implemented exactly as proposed, but several ideas influenced later product directions, especially the move toward simpler filtering.</p>
+        <h3>What I’d Do Next</h3>
+        <p>With more time, I would validate the main flows with real customers, especially filtering, bundles and comparison on mobile. I would also follow implementation more closely to make sure the final product preserves the intended interactions and visual hierarchy.</p>
+      </section>
 
-        </section>
-
-
-
-        <!-- Slide 3 -->
-
-        <section class="case-study-slide-wrap">
-
-            <img
-                class="case-study-slide"
-                src="3.webp"
-                alt="Qareb case study"
-                loading="lazy"
-                decoding="async"
-            >
-
-        </section>
-
-
-
-        <!-- Slide 4 -->
-
-        <section class="case-study-slide-wrap">
-
-            <img
-                class="case-study-slide"
-                src="4.webp"
-                alt="Qareb case study"
-                loading="lazy"
-                decoding="async"
-            >
-
-        </section>
-
-
-
-        <!-- Slide 5 -->
-
-        <section class="case-study-slide-wrap">
-
-            <img
-                class="case-study-slide"
-                src="5.webp"
-                alt="Qareb case study"
-                loading="lazy"
-                decoding="async"
-            >
-
-        </section>
-
-
-
-        <!-- Slide 6 -->
-
-        <section class="case-study-slide-wrap">
-
-            <img
-                class="case-study-slide"
-                src="6.webp"
-                alt="Qareb case study"
-                loading="lazy"
-                decoding="async"
-            >
-
-        </section>
-
-
-
-        <!-- Slide 7 -->
-
-        <section class="case-study-slide-wrap">
-
-            <img
-                class="case-study-slide"
-                src="7.webp"
-                alt="Qareb case study"
-                loading="lazy"
-                decoding="async"
-            >
-
-        </section>
-
-
-
-        <!-- Slide 8 -->
-
-        <section class="case-study-slide-wrap">
-
-            <img
-                class="case-study-slide"
-                src="8.webp"
-                alt="Qareb case study"
-                loading="lazy"
-                decoding="async"
-            >
-
-        </section>
-
-
-        <!-- Slide 9 -->
-
-        <section class="case-study-slide-wrap">
-
-            <img
-                class="case-study-slide"
-                src="9.webp"
-                alt="Qareb case study"
-                loading="lazy"
-                decoding="async"
-            >
-
-        </section>
-
-
-        <!-- Slide 10 -->
-
-        <section class="case-study-slide-wrap">
-
-            <img
-                class="case-study-slide"
-                src="10.webp"
-                alt="Qareb case study"
-                loading="lazy"
-                decoding="async"
-            >
-
-        </section>
-
-
-        <!-- Slide 11 -->
-
-        <section class="case-study-slide-wrap">
-
-            <img
-                class="case-study-slide"
-                src="11.webp"
-                alt="Qareb case study"
-                loading="lazy"
-                decoding="async"
-            >
-
-        </section>
-
+      <div class="study-end">
+        <a
+          class="study-link"
+          href="../Qareb_Case_Study.pdf"
+          target="_blank"
+          rel="noopener"
+        >
+          View PDF presentation <span aria-hidden="true">↗</span>
+        </a>
+        <a class="study-link" href="#qareb">Back to top <span aria-hidden="true">↑</span></a>
+      </div>
     </main>
 
-    <div class="case-study-actions">
-    
-        <a
-            class="light-mid case-study-download"
-            href="../Qareb_Case_Study.pdf"
-            download
-        >
-            Download Case Study
-    
-            <svg
-                class="download-icon"
-                width="16"
-                height="16"
-                viewBox="0 0 16 16"
-                fill="none"
-                aria-hidden="true"
-            >
-                <path
-                    d="M8 2V11M4.5 7.5L8 11L11.5 7.5M3 14H13"
-                    stroke="currentColor"
-                    stroke-width="1.7"
-                    stroke-linecap="round"
-                    stroke-linejoin="round"
-                />
-            </svg>
-        </a>
-    
-        <button
-            class="black-mid scroll-top-inline"
-            id="scrollTopButton"
-            aria-label="Back to top"
-        >
-            <svg
-                class="scroll-top-icon"
-                viewBox="0 0 16 16"
-                fill="none"
-                aria-hidden="true"
-            >
-                <path
-                    d="M4 9L8 5L12 9"
-                    stroke="currentColor"
-                    stroke-width="1.7"
-                    stroke-linecap="round"
-                    stroke-linejoin="round"
-                />
-                <path
-                    d="M4 13L8 9L12 13"
-                    stroke="currentColor"
-                    stroke-width="1.7"
-                    stroke-linecap="round"
-                    stroke-linejoin="round"
-                />
-            </svg>
-        </button>
-    
-    </div>
-
-
-    <!-- =========================
-         FOOTER
-         ========================= -->
+    <dialog class="study-viewer" aria-label="Screen preview">
+      <div class="viewer-tools">
+        <button type="button" class="viewer-size" aria-pressed="false">Zoom in</button>
+        <button type="button" class="viewer-close" aria-label="Close preview" autofocus>×</button>
+      </div>
+      <div class="viewer-area" tabindex="0" aria-label="Preview image">
+        <img alt="">
+      </div>
+    </dialog>
 
     <footer class="site-footer">
       <span class="footer-name">Imad Al Deen Abu Alfa</span>
@@ -510,199 +540,9 @@
         );
 
     </script>
-
-
-
-    <!-- =========================
-         FOOTER SPARKLES
-         ========================= -->
-
-    <script>
-
-        const footerSparkleContainer =
-            document.querySelector('.footer-sparkles');
-
-
-        if (footerSparkleContainer) {
-
-            const footerSparkleCount = 20;
-
-
-            for (
-                let i = 0;
-                i < footerSparkleCount;
-                i++
-            ) {
-
-                const sparkle =
-                    document.createElement('span');
-
-
-                sparkle.classList.add(
-                    'hero-sparkle'
-                );
-
-
-                const size =
-                    Math.random() * 2 + 1.5;
-
-                const x =
-                    Math.random() * 100;
-
-                const duration =
-                    Math.random() * 8 + 9;
-
-                const delay =
-                    Math.random() * -15;
-
-                const drift =
-                    Math.random() * 100 - 50;
-
-                const opacity =
-                    Math.random() * 0.35 + 0.2;
-
-
-                sparkle.style.setProperty(
-                    '--size',
-                    `${size}px`
-                );
-
-                sparkle.style.setProperty(
-                    '--x',
-                    `${x}%`
-                );
-
-                sparkle.style.setProperty(
-                    '--duration',
-                    `${duration}s`
-                );
-
-                sparkle.style.setProperty(
-                    '--delay',
-                    `${delay}s`
-                );
-
-                sparkle.style.setProperty(
-                    '--drift',
-                    `${drift}px`
-                );
-
-                sparkle.style.setProperty(
-                    '--opacity',
-                    opacity
-                );
-
-
-                footerSparkleContainer.appendChild(
-                    sparkle
-                );
-
-            }
-
-        }
-
-    </script>
-
-
-
-    <!-- Existing site scripts -->
-
     <script src="../cursor.js"></script>
     <script src="../email-copy.js"></script>
-
-
-
-    <!-- =========================
-         REVEAL ANIMATION
-         ========================= -->
-
-    <script>
-
-        const revealEls =
-            document.querySelectorAll('.reveal');
-
-
-        if ('IntersectionObserver' in window) {
-
-            const revealObserver =
-                new IntersectionObserver(
-
-                    (entries) => {
-
-                        entries.forEach(
-                            (entry, i) => {
-
-                                if (
-                                    entry.isIntersecting
-                                ) {
-
-                                    entry.target.style.transitionDelay =
-                                        (i % 3) * 60 + 'ms';
-
-                                    entry.target.classList.add(
-                                        'in-view'
-                                    );
-
-                                    revealObserver.unobserve(
-                                        entry.target
-                                    );
-
-                                }
-
-                            }
-                        );
-
-                    },
-
-                    {
-                        threshold: 0.12,
-                        rootMargin:
-                            '0px 0px -60px 0px'
-                    }
-
-                );
-
-
-            revealEls.forEach(
-                el =>
-                    revealObserver.observe(el)
-            );
-
-        }
-
-        else {
-
-            revealEls.forEach(
-                el =>
-                    el.classList.add('in-view')
-            );
-
-        }
-
-    </script>
-
-    <!-- =========================
-         SCROLL TO TOP BUTTON
-         ========================= -->
-    <script>
-        const scrollTopButton =
-            document.getElementById('scrollTopButton');
-    
-        const firstSlide =
-            document.querySelector('.case-study-slide-wrap');
-    
-        scrollTopButton.addEventListener('click', () => {
-    
-            firstSlide.scrollIntoView({
-                behavior: 'smooth',
-                block: 'start'
-            });
-    
-        });
-    </script>
-
     <script src="../button-hover.js"></script>
-
+    <script src="qareb.js"></script>
 </body>
-
 </html>

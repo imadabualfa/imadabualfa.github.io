@@ -13,10 +13,10 @@
     <script src="../theme.js"></script>
     <link rel="stylesheet" href="../buttons.css">
     <link rel="stylesheet" href="../styles.css">
-    <link rel="stylesheet" href="../case-study.css">
+    <link rel="stylesheet" href="bitaqa.css">
 
-    <!-- Load the first slide immediately -->
     <link rel="preload" as="image" href="1.webp">
+    <link rel="preload" as="font" href="../bloodmoon/assets/jakarta.ttf" type="font/ttf" crossorigin>
 </head>
 
 
@@ -30,7 +30,7 @@
 
         <div
             class="logo-hover"
-            onclick="window.location.href='../'"
+            onclick="window.location.href='../index.html'"
         >
             <img class="logo logo-black" src="../Logo.svg" alt="Imad Logo">
             <img class="logo logo-yellow" src="../Logo-yellow.svg" alt="">
@@ -156,248 +156,231 @@
         updateProgress();
       })();
     </script>
-
+    
     <!-- =========================
          CASE STUDY
          ========================= -->
 
-    <main class="case-study">
+    <main class="study" id="bitaqa">
+      <nav class="study-index" aria-label="Case study sections">
+        <a href="#overview" aria-current="location">Overview</a>
+        <a href="#discovery">Discovery</a>
+        <a href="#audit">Product audit</a>
+        <a href="#define">Priorities</a>
+        <a href="#system">Design system</a>
+        <a href="#process">Process</a>
+        <a href="#dashboard">Dashboard</a>
+        <a href="#users">Users &amp; cards</a>
+        <a href="#tools">Admin tools</a>
+        <a href="#outcome">Outcome</a>
+      </nav>
 
+      <header>
+        <h1 class="study-cover">
+          <img src="1.webp" width="1920" height="1080" alt="Bitaqa Admin Portal" fetchpriority="high">
+        </h1>
+        <div class="study-info">
+          <dl>
+            <div><dt>Role</dt><dd>UX/UI Designer</dd></div>
+            <div><dt>Team</dt><dd>1 Designer + 1 Full-Stack Developer</dd></div>
+            <div><dt>Company</dt><dd>iSolution</dd></div>
+            <div><dt>Platform</dt><dd>Desktop Web Application</dd></div>
+          </dl>
+        </div>
+      </header>
 
-        <!-- Slide 1 -->
+      <section id="overview">
+        <span class="study-label">Scope</span>
+        <h2>Rebuilding at Speed</h2>
+        <p>Bitaqa is a digital business card platform designed to scale from individual users to enterprise organizations. While the consumer side handles contact sharing, managing an entire company’s digital identity footprint requires a centralized administrative hub.</p>
+        <p>Working alongside a developer, I worked on the complete UX/UI overhaul of the admin web application.</p>
+        <dl class="study-stats">
+          <div><dt>Pages redesigned</dt><dd>20+</dd></div>
+          <div><dt>Weeks, design to ship</dt><dd>2</dd></div>
+        </dl>
+      </section>
 
-        <section class="case-study-slide-wrap">
+      <section id="discovery">
+        <span class="study-label">Discovery</span>
+        <h2>The Portal Had Outgrown Its UI</h2>
+        <p>When I joined the project, Bitaqa was still a work in progress, and I had worked on several features before while following the original visual direction.</p>
+        <p>As the project grew, problems became harder to ignore. The interface felt heavy, leading to simple admin tasks being more complicated than they should.</p>
+        <p>After several discussions across the company, we agreed to do a new direction focused on a functional admin portal that followed clarity and ease of use.</p>
+        <div class="study-media">
+          <figure>
+            <a class="study-zoom study-screen" href="assets/old-directory.webp" aria-label="Enlarge: Original directory with a grid of employee cards">
+              <img src="assets/old-directory.webp" width="1920" height="1080" alt="Original directory with a grid of employee cards" loading="lazy" decoding="async">
+            </a>
+            <figcaption>One of the few images showcasing the old design</figcaption>
+          </figure>
+        </div>
+      </section>
 
-            <img
-                class="case-study-slide"
-                src="1.webp"
-                alt="Bitaqa Admin Portal case study cover"
-                fetchpriority="high"
-            >
+      <section id="audit">
+        <span class="study-label">Product Audit</span>
+        <h2>The Problem Was Bigger Than Visuals</h2>
+        <p>The original admin portal suffered from poor design execution and alignment issues. It also did not follow a specific design system which made the whole interface feel unbalanced.</p>
+        <ul>
+          <li><strong>Oversized Components:</strong> Large visuals took up too much space and reduced the amount of useful information visible at once.</li>
+          <li><strong>Inconsistent Spacing:</strong> Spacing and alignment changed from one area to another, making otherwise simple tasks harder to navigate.</li>
+          <li><strong>Weak Hierarchy:</strong> Content often competed for attention instead of guiding the user, making the interface harder for admins to scan.</li>
+          <li><strong>Visual Clutter:</strong> Excessive decorative shapes and UI elements distracted from what was meant to be a functional admin tool.</li>
+        </ul>
+        <p>These audit findings made it easier to fix what’s needed quickly and efficiently. Keeping in mind that it’s an admin portal, made us focus on the function more than the visuals while still maintaining a balance between them.</p>
+      </section>
 
-        </section>
+      <section id="define">
+        <span class="study-label">Define</span>
+        <h2>Fix the Foundation First</h2>
+        <p>The redesign needed to simplify the experience instead of rebuilding the product from scratch.</p>
+        <ul>
+          <li><strong>Clarity:</strong> Function before decoration.</li>
+          <li><strong>Consistency:</strong> Shared patterns across the portal.</li>
+          <li><strong>Scalability:</strong> Support existing and future features without creating more UI debt.</li>
+          <li><strong>Feasibility:</strong> Work within the existing backend, frontend and development setup.</li>
+        </ul>
+        <p>To set these priorities, the developer and I reviewed the old design in detail to understand its logic and identify gaps.</p>
+        <div class="study-media">
+          <figure>
+            <a class="study-zoom study-screen" href="assets/old-settings.webp" aria-label="Enlarge: Original settings screen with subscription options">
+              <img src="assets/old-settings.webp" width="1920" height="1080" alt="Original settings screen with subscription options" loading="lazy" decoding="async">
+            </a>
+            <figcaption>Another one of the few images showcasing the old design</figcaption>
+          </figure>
+        </div>
+      </section>
 
+      <section id="system">
+        <span class="study-label">Strategy &amp; Foundation</span>
+        <h2>One Design Language</h2>
+        <p>The developer already had access to a ready-made design system that would make implementation easier for him.</p>
+        <p>Rather than rebuilding every component from scratch, I adapted it to Bitaqa’s branding and reused it across the redesign, saving us a lot of time.</p>
+        <div class="study-media">
+          <figure>
+            <a class="study-zoom study-screen" href="assets/design-system.webp" aria-label="Enlarge: Bitaqa typography, colors, components and form states">
+              <img src="assets/design-system.webp" width="3242" height="2462" alt="Bitaqa typography, colors, components and form states" loading="lazy" decoding="async">
+            </a>
+            <figcaption>The Design System</figcaption>
+          </figure>
+        </div>
+      </section>
 
+      <section id="process">
+        <span class="study-label">Ideation &amp; Prototyping</span>
+        <h2>Designing in Parallel</h2>
+        <p>There was no need to start with basic wireframes as this was an existing product.</p>
+        <p>Design and development progressed almost in parallel, allowing us to quickly review and adjust as we went.</p>
+        <p>We also held almost daily meetings with the wider team, keeping them updated and taking their live feedback into consideration.</p>
+        <ol class="study-process" role="list">
+          <li>Existing Design</li>
+          <li>High-Fidelity Design</li>
+          <li>Development</li>
+          <li>Review</li>
+          <li>Refinement</li>
+        </ol>
+      </section>
 
-        <!-- Slide 2 -->
+      <section id="dashboard">
+        <span class="study-label">The Solution</span>
+        <h2>From Cards to an Overview</h2>
+        <h3>Dashboard</h3>
+        <p>Instead of only displaying user cards as in the old design, I focused on an overview with stats and access to the users in table form, making important information easier to scan.</p>
+        <ul>
+          <li><strong>Stat Cards:</strong> Tracking total cards, opened &amp; shared cards, and recently updated cards.</li>
+          <li><strong>Data Visualization:</strong> Dedicated charts monitoring card allocation and engagement over time.</li>
+          <li><strong>Activity Table:</strong> Quick access to the latest cards added to the system.</li>
+        </ul>
+        <div class="study-media">
+          <figure>
+            <a class="study-zoom study-screen" href="assets/dashboard.webp" aria-label="Enlarge: Dashboard with card statistics, charts and recent activity">
+              <img src="assets/dashboard.webp" width="1446" height="906" alt="Dashboard with card statistics, charts and recent activity" loading="lazy" decoding="async">
+            </a>
+            <figcaption>Dashboard</figcaption>
+          </figure>
+        </div>
+      </section>
 
-        <section class="case-study-slide-wrap">
+      <section id="users">
+        <span class="study-label">The Solution</span>
+        <h2>One Profile, 3 Formats</h2>
+        <h3>Users &amp; Card Management</h3>
+        <p>Managing a user also meant managing how their information appeared across different card formats.</p>
+        <ul>
+          <li><strong>User Directory:</strong> A table-based user list with the option to edit each user’s information.</li>
+          <li><strong>Multi-Format Previewing:</strong> Integrated previews allowing admins to inspect how a profile renders as a Web Card, Mobile Card, or Physical Card.</li>
+        </ul>
+        <div class="study-media paired">
+          <figure>
+            <a class="study-zoom study-screen" href="assets/user-edit.webp" aria-label="Enlarge: Edit user details and contact information">
+              <img src="assets/user-edit.webp" width="1446" height="906" alt="Edit user details and contact information" loading="lazy" decoding="async">
+            </a>
+            <figcaption>User Edit</figcaption>
+          </figure>
+          <figure>
+            <a class="study-zoom study-screen" href="assets/web-card.webp" aria-label="Enlarge: Web card preview with contact details and QR code">
+              <img src="assets/web-card.webp" width="1446" height="906" alt="Web card preview with contact details and QR code" loading="lazy" decoding="async">
+            </a>
+            <figcaption>Web Card</figcaption>
+          </figure>
+        </div>
+      </section>
 
-            <img
-                class="case-study-slide"
-                src="2.webp"
-                alt="Bitaqa Admin Portal case study"
-                loading="lazy"
-                decoding="async"
-            >
+      <section id="tools">
+        <span class="study-label">The Solution</span>
+        <h2>Same Logic, Different Tools</h2>
+        <h3>Admin Tools</h3>
+        <p>Beyond users and cards, the portal covered the wider admin experience through departments, groups, branches, company management, reports and history, with additional configuration tools grouped under Settings.</p>
+        <p>Although these areas served different purposes, I kept a consistent layout so that admins could move through the system intuitively without having to relearn the interface.</p>
+        <div class="study-media paired">
+          <figure>
+            <a class="study-zoom study-screen" href="assets/reports.webp" aria-label="Enlarge: Report filters and results table">
+              <img src="assets/reports.webp" width="1446" height="912" alt="Report filters and results table" loading="lazy" decoding="async">
+            </a>
+            <figcaption>Reports</figcaption>
+          </figure>
+          <figure>
+            <a class="study-zoom study-screen" href="assets/branch-edit.webp" aria-label="Enlarge: Edit branch details and location on a map">
+              <img src="assets/branch-edit.webp" width="1446" height="906" alt="Edit branch details and location on a map" loading="lazy" decoding="async">
+            </a>
+            <figcaption>Branch Edit</figcaption>
+          </figure>
+        </div>
+      </section>
 
-        </section>
+      <section id="outcome">
+        <span class="study-label">Outcome &amp; Reflection</span>
+        <h2>Validated, Not Tested</h2>
+        <p>The redesign was completed quickly and validated internally, but you know that isn't the same thing as usability testing with real administrators.</p>
+        <h3>Internal Review</h3>
+        <p>After the first version was implemented, we reviewed it with the wider team, including designers, developers, marketing and the head of the CEO office. The new direction was received positively, especially for being cleaner and less visually straining.</p>
+        <h3>Outcome</h3>
+        <p>The redesign covered more than 20 screens and was designed and implemented in around two weeks through close collaboration with the developer.</p>
+        <h3>What I’d Do Next</h3>
+        <p>We didn't conduct formal usability testing with actual administrators. With more time, I would test the main workflows with real admins to evaluate navigation and then improve the experience based on their feedback.</p>
+      </section>
 
-
-
-        <!-- Slide 3 -->
-
-        <section class="case-study-slide-wrap">
-
-            <img
-                class="case-study-slide"
-                src="3.webp"
-                alt="Bitaqa Admin Portal case study"
-                loading="lazy"
-                decoding="async"
-            >
-
-        </section>
-
-
-
-        <!-- Slide 4 -->
-
-        <section class="case-study-slide-wrap">
-
-            <img
-                class="case-study-slide"
-                src="4.webp"
-                alt="Bitaqa Admin Portal case study"
-                loading="lazy"
-                decoding="async"
-            >
-
-        </section>
-
-
-
-        <!-- Slide 5 -->
-
-        <section class="case-study-slide-wrap">
-
-            <img
-                class="case-study-slide"
-                src="5.webp"
-                alt="Bitaqa Admin Portal case study"
-                loading="lazy"
-                decoding="async"
-            >
-
-        </section>
-
-
-
-        <!-- Slide 6 -->
-
-        <section class="case-study-slide-wrap">
-
-            <img
-                class="case-study-slide"
-                src="6.webp"
-                alt="Bitaqa Admin Portal case study"
-                loading="lazy"
-                decoding="async"
-            >
-
-        </section>
-
-
-
-        <!-- Slide 7 -->
-
-        <section class="case-study-slide-wrap">
-
-            <img
-                class="case-study-slide"
-                src="7.webp"
-                alt="Bitaqa Admin Portal case study"
-                loading="lazy"
-                decoding="async"
-            >
-
-        </section>
-
-
-
-        <!-- Slide 8 -->
-
-        <section class="case-study-slide-wrap">
-
-            <img
-                class="case-study-slide"
-                src="8.webp"
-                alt="Bitaqa Admin Portal case study"
-                loading="lazy"
-                decoding="async"
-            >
-
-        </section>
-
-
-        <!-- Slide 9 -->
-
-        <section class="case-study-slide-wrap">
-
-            <img
-                class="case-study-slide"
-                src="9.webp"
-                alt="Bitaqa Admin Portal case study"
-                loading="lazy"
-                decoding="async"
-            >
-
-        </section>
-
-
-        <!-- Slide 10 -->
-
-        <section class="case-study-slide-wrap">
-
-            <img
-                class="case-study-slide"
-                src="10.webp"
-                alt="Bitaqa Admin Portal case study"
-                loading="lazy"
-                decoding="async"
-            >
-
-        </section>
-
-
-        <!-- Slide 11 -->
-
-        <section class="case-study-slide-wrap">
-
-            <img
-                class="case-study-slide"
-                src="11.webp"
-                alt="Bitaqa Admin Portal case study"
-                loading="lazy"
-                decoding="async"
-            >
-
-        </section>
-
+      <div class="study-end">
+        <a
+          class="study-link"
+          href="../Bitaqa_Admin_Portal_Case_Study.pdf"
+          target="_blank"
+          rel="noopener"
+        >
+          View PDF presentation <span aria-hidden="true">↗</span>
+        </a>
+        <a class="study-link" href="#bitaqa">Back to top <span aria-hidden="true">↑</span></a>
+      </div>
     </main>
 
-
-    <div class="case-study-actions">
-        
-        <a
-            class="light-mid case-study-download"
-            href="../Bitaqa_Admin_Portal_Case_Study.pdf"
-            download
-        >
-            Download Case Study
-        
-            <svg
-                class="download-icon"
-                width="16"
-                height="16"
-                viewBox="0 0 16 16"
-                fill="none"
-                aria-hidden="true"
-            >
-                <path
-                    d="M8 2V11M4.5 7.5L8 11L11.5 7.5M3 14H13"
-                    stroke="currentColor"
-                    stroke-width="1.7"
-                    stroke-linecap="round"
-                    stroke-linejoin="round"
-                />
-            </svg>
-        </a>
-        
-        <button
-            class="black-mid scroll-top-inline"
-            id="scrollTopButton"
-            aria-label="Back to top"
-        >
-            <svg
-                class="scroll-top-icon"
-                viewBox="0 0 16 16"
-                fill="none"
-                aria-hidden="true"
-            >
-                <path
-                    d="M4 9L8 5L12 9"
-                    stroke="currentColor"
-                    stroke-width="1.7"
-                    stroke-linecap="round"
-                    stroke-linejoin="round"
-                />
-                <path
-                    d="M4 13L8 9L12 13"
-                    stroke="currentColor"
-                    stroke-width="1.7"
-                    stroke-linecap="round"
-                    stroke-linejoin="round"
-                />
-            </svg>
-        </button>
-        
-    </div>
-
-
-    <!-- =========================
-         FOOTER
-         ========================= -->
+    <dialog class="study-viewer" aria-label="Screen preview">
+      <div class="viewer-tools">
+        <button type="button" class="viewer-size" aria-pressed="false">Zoom in</button>
+        <button type="button" class="viewer-close" aria-label="Close preview" autofocus>×</button>
+      </div>
+      <div class="viewer-area" tabindex="0" aria-label="Preview image">
+        <img alt="">
+      </div>
+    </dialog>
 
     <footer class="site-footer">
       <span class="footer-name">Imad Al Deen Abu Alfa</span>
@@ -511,199 +494,9 @@
         );
 
     </script>
-
-
-
-    <!-- =========================
-         FOOTER SPARKLES
-         ========================= -->
-
-    <script>
-
-        const footerSparkleContainer =
-            document.querySelector('.footer-sparkles');
-
-
-        if (footerSparkleContainer) {
-
-            const footerSparkleCount = 20;
-
-
-            for (
-                let i = 0;
-                i < footerSparkleCount;
-                i++
-            ) {
-
-                const sparkle =
-                    document.createElement('span');
-
-
-                sparkle.classList.add(
-                    'hero-sparkle'
-                );
-
-
-                const size =
-                    Math.random() * 2 + 1.5;
-
-                const x =
-                    Math.random() * 100;
-
-                const duration =
-                    Math.random() * 8 + 9;
-
-                const delay =
-                    Math.random() * -15;
-
-                const drift =
-                    Math.random() * 100 - 50;
-
-                const opacity =
-                    Math.random() * 0.35 + 0.2;
-
-
-                sparkle.style.setProperty(
-                    '--size',
-                    `${size}px`
-                );
-
-                sparkle.style.setProperty(
-                    '--x',
-                    `${x}%`
-                );
-
-                sparkle.style.setProperty(
-                    '--duration',
-                    `${duration}s`
-                );
-
-                sparkle.style.setProperty(
-                    '--delay',
-                    `${delay}s`
-                );
-
-                sparkle.style.setProperty(
-                    '--drift',
-                    `${drift}px`
-                );
-
-                sparkle.style.setProperty(
-                    '--opacity',
-                    opacity
-                );
-
-
-                footerSparkleContainer.appendChild(
-                    sparkle
-                );
-
-            }
-
-        }
-
-    </script>
-
-
-
-    <!-- Existing site scripts -->
-
     <script src="../cursor.js"></script>
     <script src="../email-copy.js"></script>
-
-
-
-    <!-- =========================
-         REVEAL ANIMATION
-         ========================= -->
-
-    <script>
-
-        const revealEls =
-            document.querySelectorAll('.reveal');
-
-
-        if ('IntersectionObserver' in window) {
-
-            const revealObserver =
-                new IntersectionObserver(
-
-                    (entries) => {
-
-                        entries.forEach(
-                            (entry, i) => {
-
-                                if (
-                                    entry.isIntersecting
-                                ) {
-
-                                    entry.target.style.transitionDelay =
-                                        (i % 3) * 60 + 'ms';
-
-                                    entry.target.classList.add(
-                                        'in-view'
-                                    );
-
-                                    revealObserver.unobserve(
-                                        entry.target
-                                    );
-
-                                }
-
-                            }
-                        );
-
-                    },
-
-                    {
-                        threshold: 0.12,
-                        rootMargin:
-                            '0px 0px -60px 0px'
-                    }
-
-                );
-
-
-            revealEls.forEach(
-                el =>
-                    revealObserver.observe(el)
-            );
-
-        }
-
-        else {
-
-            revealEls.forEach(
-                el =>
-                    el.classList.add('in-view')
-            );
-
-        }
-
-    </script>
-
-    <!-- =========================
-         SCROLL TO TOP BUTTON
-         ========================= -->
-    <script>
-        const scrollTopButton =
-            document.getElementById('scrollTopButton');
-    
-        const firstSlide =
-            document.querySelector('.case-study-slide-wrap');
-    
-        scrollTopButton.addEventListener('click', () => {
-    
-            firstSlide.scrollIntoView({
-                behavior: 'smooth',
-                block: 'start'
-            });
-    
-        });
-    </script>
-
     <script src="../button-hover.js"></script>
-
+    <script src="bitaqa.js"></script>
 </body>
-
 </html>

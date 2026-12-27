@@ -6,17 +6,17 @@
 
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <title>Lost & Found — Imad Al Deen Abu Alfa</title>
+    <title>Lost &amp; Found — Imad Al Deen Abu Alfa</title>
 
     <link rel="icon" type="image/png" href="../favicon.png">
 
     <script src="../theme.js"></script>
     <link rel="stylesheet" href="../buttons.css">
     <link rel="stylesheet" href="../styles.css">
-    <link rel="stylesheet" href="../case-study.css">
+    <link rel="stylesheet" href="lost-found.css">
 
-    <!-- Load the first slide immediately -->
     <link rel="preload" as="image" href="1.webp">
+    <link rel="preload" as="font" href="../bloodmoon/assets/jakarta.ttf" type="font/ttf" crossorigin>
 </head>
 
 
@@ -30,7 +30,7 @@
 
         <div
             class="logo-hover"
-            onclick="window.location.href='../'"
+            onclick="window.location.href='../index.html'"
         >
             <img class="logo logo-black" src="../Logo.svg" alt="Imad Logo">
             <img class="logo logo-yellow" src="../Logo-yellow.svg" alt="">
@@ -161,197 +161,185 @@
          CASE STUDY
          ========================= -->
 
-    <main class="case-study">
+    <main class="study" id="lost-found">
+      <nav class="study-index" aria-label="Case study sections">
+        <a href="#overview" aria-current="location">Overview</a>
+        <a href="#problem">Problem</a>
+        <a href="#matching">Private matching</a>
+        <a href="#reporting">Reporting</a>
+        <a href="#chat">Private chat</a>
+        <a href="#items">My Items</a>
+        <a href="#reflection">Reflection</a>
+      </nav>
+      <header>
+        <h1 class="study-cover">
+          <img src="1.webp" width="1920" height="1080" alt="Lost &amp; Found — UX/UI · Personal project" fetchpriority="high">
+        </h1>
+        <div class="study-info">
+          <dl>
+            <div><dt>Role</dt><dd>Product Designer · UX/UI &amp; product logic</dd></div>
+            <div><dt>Team</dt><dd>1 Designer · 2 Developers</dd></div>
+            <div><dt>Project</dt><dd>Personal Concept</dd></div>
+            <div><dt>Status</dt><dd>UX/UI completed · Development unfinished</dd></div>
+          </dl>
+        </div>
+      </header>
 
+      <section id="overview">
+        <div class="study-label">[Overview]</div>
+        <h2>What if lost and found reports could find each other first?</h2>
+        <p>Lost &amp; Found is a concept for privately matching lost and found reports instead of publishing them for everyone to browse. Users describe what they lost or found, and the system compares details such as the item, description, photos, location and date before connecting potential matches through a private chat.</p>
+        <div class="study-phones">
+          <a class="study-zoom study-screen" href="assets/profile.webp" aria-label="Enlarge: User profile">
+            <img src="assets/profile.webp" width="430" height="932" alt="User profile" loading="lazy" decoding="async">
+          </a>
+          <a class="study-zoom study-screen" href="assets/report-home-light.webp" aria-label="Enlarge: Choose whether to report a lost or found item">
+            <img src="assets/report-home-light.webp" width="430" height="932" alt="Choose whether to report a lost or found item" loading="lazy" decoding="async">
+          </a>
+          <a class="study-zoom study-screen" href="assets/settings.webp" aria-label="Enlarge: Account and appearance settings">
+            <img src="assets/settings.webp" width="430" height="932" alt="Account and appearance settings" loading="lazy" decoding="async">
+          </a>
+        </div>
+      </section>
 
-        <!-- Slide 1 -->
+      <section id="problem">
+        <div class="study-label">[Problem Framing]</div>
+        <h2>Public lost-and-found posts can reveal too much.</h2>
+        <p>Traditional lost-and-found posts rely on publicly sharing enough information for someone to recognize an item. But the same details can also help someone falsely claim it.</p>
+        <p>We wanted a way for lost and found reports to identify each other without exposing every report publicly.</p>
+        <figure class="public-report">
+          <div>
+            <strong>Lost Wallet</strong>
+            <span>Black leather wallet</span>
+            <span>ABC Mall · 21/2/2028 · Around 6 PM</span>
+            <span>Contains ID + bank cards</span>
+          </div>
+          <figcaption>Anyone can see the same identifying details.</figcaption>
+        </figure>
+        <p class="study-note">The information needed to identify the item is also the information that can be exploited.</p>
+      </section>
 
-        <section class="case-study-slide-wrap">
+      <section id="matching">
+        <div class="study-label">[Product Strategy · Define]</div>
+        <h2>Instead of browsing public listings, users are matched privately.</h2>
+        <p>Lost and found reports are kept private rather than published for everyone to browse.</p>
+        <p>The system compares report details and only connects users when it identifies a potential match.</p>
+        <ol class="match-flow" role="list" aria-label="Private matching process">
+          <li class="report-pair"><span>Lost Report</span><span>Found Report</span></li>
+          <li>AI Matching
+            <ul aria-label="Details compared">
+              <li>Photos</li><li>Item type</li><li>Description</li><li>Location</li><li>Date &amp; time</li>
+            </ul>
+          </li>
+          <li>Potential Match</li>
+          <li>Private Chat</li>
+          <li>Resolved</li>
+        </ol>
+        <p class="study-note">No public item listings</p>
+      </section>
 
-            <img
-                class="case-study-slide"
-                src="1.webp"
-                alt="Lost & Found case study cover"
-                fetchpriority="high"
-            >
+      <section id="reporting">
+        <div class="study-label">[UX Design]</div>
+        <h2>Lost or found, users follow the same reporting flow.</h2>
+        <p>Both lost and found reports follow the same sequence, collecting the information the matching system needs: a photo, item type, description, location, date and time, followed by a final review.</p>
+        <p>For lost items, adding a photo is optional because the owner may not have one available. Date and time remain optional in both flows when the exact moment is unknown.</p>
+        <div class="study-phones report-flow">
+          <a class="study-zoom study-screen" href="assets/report-home-dark.webp" aria-label="Enlarge: Choose a report type">
+            <img src="assets/report-home-dark.webp" width="430" height="932" alt="Choose a report type" loading="lazy" decoding="async">
+          </a>
+          <a class="study-zoom study-screen" href="assets/report-photo.webp" aria-label="Enlarge: Add an optional photo of a lost item">
+            <img src="assets/report-photo.webp" width="430" height="932" alt="Add an optional photo of a lost item" loading="lazy" decoding="async">
+          </a>
+          <a class="study-zoom study-screen" href="assets/report-type.webp" aria-label="Enlarge: Select the item type">
+            <img src="assets/report-type.webp" width="430" height="932" alt="Select the item type" loading="lazy" decoding="async">
+          </a>
+          <a class="study-zoom study-screen" href="assets/report-description.webp" aria-label="Enlarge: Describe the item">
+            <img src="assets/report-description.webp" width="430" height="932" alt="Describe the item" loading="lazy" decoding="async">
+          </a>
+          <a class="study-zoom study-screen" href="assets/report-location.webp" aria-label="Enlarge: Choose a location on the map">
+            <img src="assets/report-location.webp" width="430" height="932" alt="Choose a location on the map" loading="lazy" decoding="async">
+          </a>
+          <a class="study-zoom study-screen" href="assets/report-date-time.webp" aria-label="Enlarge: Enter an optional date and time">
+            <img src="assets/report-date-time.webp" width="430" height="932" alt="Enter an optional date and time" loading="lazy" decoding="async">
+          </a>
+          <a class="study-zoom study-screen" href="assets/report-summary.webp" aria-label="Enlarge: Review the lost item report before posting">
+            <img src="assets/report-summary.webp" width="430" height="932" alt="Review the lost item report before posting" loading="lazy" decoding="async">
+          </a>
+        </div>
+      </section>
 
-        </section>
+      <section id="chat">
+        <div class="study-label">[Interaction Design]</div>
+        <h2>A potential match automatically opens a private conversation.</h2>
+        <p>After a report is posted, matching happens in the background. If the system identifies a potential match, both users receive a notification and a new conversation appears in their chat list.</p>
+        <p>Users can then confirm the match themselves and arrange the return without exposing their reports publicly.</p>
+        <div class="study-phones">
+          <a class="study-zoom study-screen" href="assets/report-posted.webp" aria-label="Enlarge: Confirmation that the lost item was posted">
+            <img src="assets/report-posted.webp" width="430" height="932" alt="Confirmation that the lost item was posted" loading="lazy" decoding="async">
+          </a>
+          <a class="study-zoom study-screen" href="assets/chat-list.webp" aria-label="Enlarge: Chat list after a potential match">
+            <img src="assets/chat-list.webp" width="430" height="932" alt="Chat list after a potential match" loading="lazy" decoding="async">
+          </a>
+          <a class="study-zoom study-screen" href="assets/conversation.webp" aria-label="Enlarge: Private conversation about a matching item">
+            <img src="assets/conversation.webp" width="430" height="932" alt="Private conversation about a matching item" loading="lazy" decoding="async">
+          </a>
+        </div>
+        <div class="match-notification">Match Notification</div>
+        <p class="study-note">Users can’t message each other before the system connects their reports.</p>
+      </section>
 
+      <section id="items">
+        <div class="study-label">[Information Architecture]</div>
+        <h2>Reports stay manageable after they’re posted.</h2>
+        <p>My Items gives users one place to track their lost, found and resolved reports.</p>
+        <p>They can search through previous reports, review their details, edit or delete them, and mark an item as returned once the situation is resolved.</p>
+        <div class="study-phones">
+          <a class="study-zoom study-screen" href="assets/my-items.webp" aria-label="Enlarge: My Items with lost, found and resolved filters">
+            <img src="assets/my-items.webp" width="430" height="932" alt="My Items with lost, found and resolved filters" loading="lazy" decoding="async">
+          </a>
+          <a class="study-zoom study-screen" href="assets/item-details.webp" aria-label="Enlarge: Report details and return action">
+            <img src="assets/item-details.webp" width="430" height="932" alt="Report details and return action" loading="lazy" decoding="async">
+          </a>
+          <a class="study-zoom study-screen" href="assets/item-returned.webp" aria-label="Enlarge: Confirmation that the item was returned">
+            <img src="assets/item-returned.webp" width="430" height="932" alt="Confirmation that the item was returned" loading="lazy" decoding="async">
+          </a>
+        </div>
+        <p class="study-note">Returned reports move to Resolved and are excluded from future matches.</p>
+      </section>
 
+      <section id="reflection">
+        <div class="study-label">[Reflection]</div>
+        <h2>What I learned, and what I’d test next</h2>
+        <p>I designed the core product logic, UX/UI, reusable component system, and both light and dark themes. Development started with two developer friends, but the product was never completed or tested in real use.</p>
+        <h3>One rule shaped the whole experience</h3>
+        <p>Keeping reports private and connecting users only after a potential match gave the product a clear direction, from the information collected in each report to when communication becomes available.</p>
+        <h3>The matching experience needs real validation</h3>
+        <p>If I continued the project, I would prototype and test how matches are identified, communicated, and confirmed, including inaccurate matches and uncertain report details, before expanding the product further.</p>
+        <p class="study-note">A focused core experience mattered more than expanding the product before its main interaction was validated.</p>
+      </section>
 
-        <!-- Slide 2 -->
-
-        <section class="case-study-slide-wrap">
-
-            <img
-                class="case-study-slide"
-                src="2.webp"
-                alt="Lost & Found case study"
-                loading="lazy"
-                decoding="async"
-            >
-
-        </section>
-
-
-
-        <!-- Slide 3 -->
-
-        <section class="case-study-slide-wrap">
-
-            <img
-                class="case-study-slide"
-                src="3.webp"
-                alt="Lost & Found case study"
-                loading="lazy"
-                decoding="async"
-            >
-
-        </section>
-
-
-
-        <!-- Slide 4 -->
-
-        <section class="case-study-slide-wrap">
-
-            <img
-                class="case-study-slide"
-                src="4.webp"
-                alt="Lost & Found case study"
-                loading="lazy"
-                decoding="async"
-            >
-
-        </section>
-
-
-
-        <!-- Slide 5 -->
-
-        <section class="case-study-slide-wrap">
-
-            <img
-                class="case-study-slide"
-                src="5.webp"
-                alt="Lost & Found case study"
-                loading="lazy"
-                decoding="async"
-            >
-
-        </section>
-
-
-
-        <!-- Slide 6 -->
-
-        <section class="case-study-slide-wrap">
-
-            <img
-                class="case-study-slide"
-                src="6.webp"
-                alt="Lost & Found case study"
-                loading="lazy"
-                decoding="async"
-            >
-
-        </section>
-
-
-
-        <!-- Slide 7 -->
-
-        <section class="case-study-slide-wrap">
-
-            <img
-                class="case-study-slide"
-                src="7.webp"
-                alt="Lost & Found case study"
-                loading="lazy"
-                decoding="async"
-            >
-
-        </section>
-
-
-
-        <!-- Slide 8 -->
-
-        <section class="case-study-slide-wrap">
-
-            <img
-                class="case-study-slide"
-                src="8.webp"
-                alt="Lost & Found case study"
-                loading="lazy"
-                decoding="async"
-            >
-
-        </section>
-
-
+      <div class="study-end">
+        <a
+          class="study-link"
+          href="../Lost_&amp;_Found_Case_Study.pdf"
+          target="_blank"
+          rel="noopener"
+        >
+          View PDF presentation <span aria-hidden="true">↗</span>
+        </a>
+        <a class="study-link" href="#lost-found">Back to top <span aria-hidden="true">↑</span></a>
+      </div>
     </main>
 
-    <div class="case-study-actions">
-    
-        <a
-            class="light-mid case-study-download"
-            href="../Lost_&_Found_Case_Study.pdf"
-            download
-        >
-            Download Case Study
-    
-            <svg
-                class="download-icon"
-                width="16"
-                height="16"
-                viewBox="0 0 16 16"
-                fill="none"
-                aria-hidden="true"
-            >
-                <path
-                    d="M8 2V11M4.5 7.5L8 11L11.5 7.5M3 14H13"
-                    stroke="currentColor"
-                    stroke-width="1.7"
-                    stroke-linecap="round"
-                    stroke-linejoin="round"
-                />
-            </svg>
-        </a>
-    
-        <button
-            class="black-mid scroll-top-inline"
-            id="scrollTopButton"
-            aria-label="Back to top"
-        >
-            <svg
-                class="scroll-top-icon"
-                viewBox="0 0 16 16"
-                fill="none"
-                aria-hidden="true"
-            >
-                <path
-                    d="M4 9L8 5L12 9"
-                    stroke="currentColor"
-                    stroke-width="1.7"
-                    stroke-linecap="round"
-                    stroke-linejoin="round"
-                />
-                <path
-                    d="M4 13L8 9L12 13"
-                    stroke="currentColor"
-                    stroke-width="1.7"
-                    stroke-linecap="round"
-                    stroke-linejoin="round"
-                />
-            </svg>
-        </button>
-    
-    </div>
-
-    <!-- =========================
-         FOOTER
-         ========================= -->
+    <dialog class="study-viewer" aria-label="Screen preview">
+      <div class="viewer-tools">
+        <button type="button" class="viewer-size" aria-pressed="false">Zoom in</button>
+        <button type="button" class="viewer-close" aria-label="Close preview" autofocus>×</button>
+      </div>
+      <div class="viewer-area" tabindex="0" aria-label="Preview image">
+        <img alt="">
+      </div>
+    </dialog>
 
     <footer class="site-footer">
       <span class="footer-name">Imad Al Deen Abu Alfa</span>
@@ -465,199 +453,9 @@
         );
 
     </script>
-
-
-
-    <!-- =========================
-         FOOTER SPARKLES
-         ========================= -->
-
-    <script>
-
-        const footerSparkleContainer =
-            document.querySelector('.footer-sparkles');
-
-
-        if (footerSparkleContainer) {
-
-            const footerSparkleCount = 20;
-
-
-            for (
-                let i = 0;
-                i < footerSparkleCount;
-                i++
-            ) {
-
-                const sparkle =
-                    document.createElement('span');
-
-
-                sparkle.classList.add(
-                    'hero-sparkle'
-                );
-
-
-                const size =
-                    Math.random() * 2 + 1.5;
-
-                const x =
-                    Math.random() * 100;
-
-                const duration =
-                    Math.random() * 8 + 9;
-
-                const delay =
-                    Math.random() * -15;
-
-                const drift =
-                    Math.random() * 100 - 50;
-
-                const opacity =
-                    Math.random() * 0.35 + 0.2;
-
-
-                sparkle.style.setProperty(
-                    '--size',
-                    `${size}px`
-                );
-
-                sparkle.style.setProperty(
-                    '--x',
-                    `${x}%`
-                );
-
-                sparkle.style.setProperty(
-                    '--duration',
-                    `${duration}s`
-                );
-
-                sparkle.style.setProperty(
-                    '--delay',
-                    `${delay}s`
-                );
-
-                sparkle.style.setProperty(
-                    '--drift',
-                    `${drift}px`
-                );
-
-                sparkle.style.setProperty(
-                    '--opacity',
-                    opacity
-                );
-
-
-                footerSparkleContainer.appendChild(
-                    sparkle
-                );
-
-            }
-
-        }
-
-    </script>
-
-
-
-    <!-- Existing site scripts -->
-
     <script src="../cursor.js"></script>
     <script src="../email-copy.js"></script>
-
-
-
-    <!-- =========================
-         REVEAL ANIMATION
-         ========================= -->
-
-    <script>
-
-        const revealEls =
-            document.querySelectorAll('.reveal');
-
-
-        if ('IntersectionObserver' in window) {
-
-            const revealObserver =
-                new IntersectionObserver(
-
-                    (entries) => {
-
-                        entries.forEach(
-                            (entry, i) => {
-
-                                if (
-                                    entry.isIntersecting
-                                ) {
-
-                                    entry.target.style.transitionDelay =
-                                        (i % 3) * 60 + 'ms';
-
-                                    entry.target.classList.add(
-                                        'in-view'
-                                    );
-
-                                    revealObserver.unobserve(
-                                        entry.target
-                                    );
-
-                                }
-
-                            }
-                        );
-
-                    },
-
-                    {
-                        threshold: 0.12,
-                        rootMargin:
-                            '0px 0px -60px 0px'
-                    }
-
-                );
-
-
-            revealEls.forEach(
-                el =>
-                    revealObserver.observe(el)
-            );
-
-        }
-
-        else {
-
-            revealEls.forEach(
-                el =>
-                    el.classList.add('in-view')
-            );
-
-        }
-
-    </script>
-
-    <!-- =========================
-         SCROLL TO TOP BUTTON
-         ========================= -->
-    <script>
-        const scrollTopButton =
-            document.getElementById('scrollTopButton');
-    
-        const firstSlide =
-            document.querySelector('.case-study-slide-wrap');
-    
-        scrollTopButton.addEventListener('click', () => {
-    
-            firstSlide.scrollIntoView({
-                behavior: 'smooth',
-                block: 'start'
-            });
-    
-        });
-    </script>
-
     <script src="../button-hover.js"></script>
-
+    <script src="lost-found.js"></script>
 </body>
-
 </html>

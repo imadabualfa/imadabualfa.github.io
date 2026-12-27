@@ -13,10 +13,10 @@
     <script src="../theme.js"></script>
     <link rel="stylesheet" href="../buttons.css">
     <link rel="stylesheet" href="../styles.css">
-    <link rel="stylesheet" href="../case-study.css">
+    <link rel="stylesheet" href="bloodmoon.css">
 
-    <!-- Load the first slide immediately -->
-    <link rel="preload" as="image" href="1.webp">
+    <link rel="preload" as="image" href="assets/cover.webp">
+    <link rel="preload" as="font" href="assets/jakarta.ttf" type="font/ttf" crossorigin>
 </head>
 
 
@@ -30,7 +30,7 @@
 
         <div
             class="logo-hover"
-            onclick="window.location.href='../'"
+            onclick="window.location.href='../index.html'"
         >
             <img class="logo logo-black" src="../Logo.svg" alt="Imad Logo">
             <img class="logo logo-yellow" src="../Logo-yellow.svg" alt="">
@@ -161,150 +161,107 @@
          CASE STUDY
          ========================= -->
 
-    <main class="case-study">
+    <main class="study" id="bloodmoon">
+      <nav class="study-index" aria-label="Case study sections">
+        <a href="#overview" aria-current="location">Overview</a>
+        <a href="#player">Player experience</a>
+        <a href="#controller">Controller experience</a>
+        <a href="#system">Design system</a>
+      </nav>
 
+      <header>
+        <h1 class="study-cover">
+          <img src="assets/bloodmoon.webp" width="600" height="233" alt="BloodMoon Escape Room">
+        </h1>
+        <div class="study-info">
+          <dl>
+            <div><dt>Role</dt><dd>UX/UI designer</dd></div>
+            <div><dt>Status</dt><dd>Development paused</dd></div>
+          </dl>
+        </div>
+      </header>
 
-        <!-- Slide 1 -->
+      <section id="overview" aria-labelledby="overview-title">
+        <div class="study-label">[Overview · Problem]</div>
+        <h2 id="overview-title">Communication should keep players inside the experience.</h2>
+        <p>Bloodmoon is a scare house where controllers watch players and actors through cameras and communicate with players using room phones.</p>
+        <p>They used Discord to chat, but players often left the app and struggled to return. Unwanted photos and voice messages also disrupted communication and broke the atmosphere.</p>
+        <p>Based on problems shared by my friend, who worked there, I designed a dedicated player app and controller interface for a proposed kiosk setup.</p>
+        <div class="study-rooms">
+          <figure><img src="assets/final-bell.webp" alt="" width="768" height="512"><figcaption>The Final Bell</figcaption></figure>
+          <figure><img src="assets/unit-43.webp" alt="" width="768" height="512"><figcaption>Unit 43</figcaption></figure>
+          <figure><img src="assets/mothers-curse.webp" alt="" width="768" height="512"><figcaption>The Mother’s Curse</figcaption></figure>
+          <figure><img src="assets/waitresses.webp" alt="" width="768" height="512"><figcaption>The Waitresses in the Walls</figcaption></figure>
+        </div>
+      </section>
 
-        <section class="case-study-slide-wrap">
+      <section id="player" aria-labelledby="player-title">
+        <div class="study-label">[Player Experience · Interaction Design]</div>
+        <h2 id="player-title">Players stay in the chat. Controllers set the pace.</h2>
+        <p>Staff select the room before the game. Players then stay in that room’s chat, with text-only messaging and no option to switch rooms.</p>
+        <p>Hints and warnings appear in the conversation and remain accessible through the Clues panel.</p>
+        <p>I kept the timer off the player interface to preserve immersion. Controllers decide when to share the remaining time, keeping control over the tension.</p>
+        <div class="study-wide study-phones">
+          <a class="study-zoom study-screen" href="assets/choose-room.webp" aria-label="Enlarge: Room selection showing The Final Bell">
+                      <img src="assets/choose-room.webp" width="430" height="932" alt="Room selection showing The Final Bell" loading="lazy" decoding="async">
+                    </a>
+          <a class="study-zoom study-screen" href="assets/chat.webp" aria-label="Enlarge: Player chat showing messages, a hint and a warning">
+                      <img src="assets/chat.webp" width="430" height="932" alt="Player chat showing messages, a hint and a warning" loading="lazy" decoding="async">
+                    </a>
+          <a class="study-zoom study-screen" href="assets/clues.webp" aria-label="Enlarge: Clues panel with saved hints and warnings">
+                      <img src="assets/clues.webp" width="430" height="932" alt="Clues panel with saved hints and warnings" loading="lazy" decoding="async">
+                    </a>
+        </div>
+      </section>
 
-            <img
-                class="case-study-slide"
-                src="1.webp"
-                alt="BloodMoon case study cover"
-                fetchpriority="high"
-            >
+      <section id="controller" aria-labelledby="controller-title">
+        <div class="study-label">[Controller Experience · Interaction Design]</div>
+        <h2 id="controller-title">Controllers manage rooms, timing, and clues in one place.</h2>
+        <p>Controllers can switch between room conversations and view the elapsed and remaining time for the selected room.</p>
+        <p>Each room has prepared hints and warnings based on common moments in the game. Controllers drag them into the chat to send them without retyping.</p>
+        <p>For situations that need a different response, controllers can type a custom message and choose to send it as a hint or warning.</p>
+        <div class="study-wide">
+          <a class="study-zoom study-screen" href="assets/controller.webp" aria-label="Enlarge: Controller view of The Final Bell, including both timers and the prepared warnings">
+                      <img src="assets/controller.webp" width="1440" height="1024" alt="Controller view of The Final Bell, including both timers and the prepared warnings" loading="lazy" decoding="async">
+                    </a>
+        </div>
+      </section>
 
-        </section>
+      <section id="system" aria-labelledby="system-title">
+        <div class="study-label">[Design System · Project Status]</div>
+        <h2 id="system-title">The component system grew alongside the screens.</h2>
+        <p>I started with a simple system using Bloodmoon’s red-and-black branding, then added reusable cards, buttons, and chat components as I designed both interfaces.</p>
+        <p>My friend (the developer) reviewed the designs and responded positively to the interface and interaction choices.</p>
+        <p>The design work was completed, but development is currently paused. The app was not tested in real use.</p>
+        <div class="study-board">
+          <a class="study-zoom study-screen" href="assets/components.webp" aria-label="Enlarge: Design system with cards, buttons, chat components and room graphics">
+                      <img src="assets/components-preview.webp" width="1072" height="1519" alt="Design system with cards, buttons, chat components and room graphics" loading="lazy" decoding="async">
+                    </a>
+        </div>
+      </section>
 
-
-
-        <!-- Slide 2 -->
-
-        <section class="case-study-slide-wrap">
-
-            <img
-                class="case-study-slide"
-                src="2.webp"
-                alt="BloodMoon case study"
-                loading="lazy"
-                decoding="async"
-            >
-
-        </section>
-
-
-
-        <!-- Slide 3 -->
-
-        <section class="case-study-slide-wrap">
-
-            <img
-                class="case-study-slide"
-                src="3.webp"
-                alt="BloodMoon case study"
-                loading="lazy"
-                decoding="async"
-            >
-
-        </section>
-
-
-
-        <!-- Slide 4 -->
-
-        <section class="case-study-slide-wrap">
-
-            <img
-                class="case-study-slide"
-                src="4.webp"
-                alt="BloodMoon case study"
-                loading="lazy"
-                decoding="async"
-            >
-
-        </section>
-
-
-
-        <!-- Slide 5 -->
-
-        <section class="case-study-slide-wrap">
-
-            <img
-                class="case-study-slide"
-                src="5.webp"
-                alt="BloodMoon case study"
-                loading="lazy"
-                decoding="async"
-            >
-
-        </section>
-
-
-
+      <div class="study-end">
+        <a
+          class="study-link"
+          href="../BloodMoon_Case_Study.pdf"
+          target="_blank"
+          rel="noopener"
+        >
+          View PDF presentation <span aria-hidden="true">↗</span>
+        </a>
+        <a class="study-link" href="#bloodmoon">Back to top <span aria-hidden="true">↑</span></a>
+      </div>
     </main>
 
-    <div class="case-study-actions">
-    
-        <a
-            class="light-mid case-study-download"
-            href="../BloodMoon_Case_Study.pdf"
-            download
-        >
-            Download Case Study
-    
-            <svg
-                class="download-icon"
-                width="16"
-                height="16"
-                viewBox="0 0 16 16"
-                fill="none"
-                aria-hidden="true"
-            >
-                <path
-                    d="M8 2V11M4.5 7.5L8 11L11.5 7.5M3 14H13"
-                    stroke="currentColor"
-                    stroke-width="1.7"
-                    stroke-linecap="round"
-                    stroke-linejoin="round"
-                />
-            </svg>
-        </a>
-    
-        <button
-            class="black-mid scroll-top-inline"
-            id="scrollTopButton"
-            aria-label="Back to top"
-        >
-            <svg
-                class="scroll-top-icon"
-                viewBox="0 0 16 16"
-                fill="none"
-                aria-hidden="true"
-            >
-                <path
-                    d="M4 9L8 5L12 9"
-                    stroke="currentColor"
-                    stroke-width="1.7"
-                    stroke-linecap="round"
-                    stroke-linejoin="round"
-                />
-                <path
-                    d="M4 13L8 9L12 13"
-                    stroke="currentColor"
-                    stroke-width="1.7"
-                    stroke-linecap="round"
-                    stroke-linejoin="round"
-                />
-            </svg>
-        </button>
-    
-    </div>
-
-    <!-- =========================
-         FOOTER
-         ========================= -->
+    <dialog class="study-viewer" aria-label="Screen preview">
+      <div class="viewer-tools">
+        <button type="button" class="viewer-size" aria-pressed="false">Zoom in</button>
+        <button type="button" class="viewer-close" aria-label="Close preview" autofocus>×</button>
+      </div>
+      <div class="viewer-area" tabindex="0" aria-label="Preview image">
+        <img alt="">
+      </div>
+    </dialog>
 
     <footer class="site-footer">
       <span class="footer-name">Imad Al Deen Abu Alfa</span>
@@ -418,199 +375,9 @@
         );
 
     </script>
-
-
-
-    <!-- =========================
-         FOOTER SPARKLES
-         ========================= -->
-
-    <script>
-
-        const footerSparkleContainer =
-            document.querySelector('.footer-sparkles');
-
-
-        if (footerSparkleContainer) {
-
-            const footerSparkleCount = 20;
-
-
-            for (
-                let i = 0;
-                i < footerSparkleCount;
-                i++
-            ) {
-
-                const sparkle =
-                    document.createElement('span');
-
-
-                sparkle.classList.add(
-                    'hero-sparkle'
-                );
-
-
-                const size =
-                    Math.random() * 2 + 1.5;
-
-                const x =
-                    Math.random() * 100;
-
-                const duration =
-                    Math.random() * 8 + 9;
-
-                const delay =
-                    Math.random() * -15;
-
-                const drift =
-                    Math.random() * 100 - 50;
-
-                const opacity =
-                    Math.random() * 0.35 + 0.2;
-
-
-                sparkle.style.setProperty(
-                    '--size',
-                    `${size}px`
-                );
-
-                sparkle.style.setProperty(
-                    '--x',
-                    `${x}%`
-                );
-
-                sparkle.style.setProperty(
-                    '--duration',
-                    `${duration}s`
-                );
-
-                sparkle.style.setProperty(
-                    '--delay',
-                    `${delay}s`
-                );
-
-                sparkle.style.setProperty(
-                    '--drift',
-                    `${drift}px`
-                );
-
-                sparkle.style.setProperty(
-                    '--opacity',
-                    opacity
-                );
-
-
-                footerSparkleContainer.appendChild(
-                    sparkle
-                );
-
-            }
-
-        }
-
-    </script>
-
-
-
-    <!-- Existing site scripts -->
-
     <script src="../cursor.js"></script>
     <script src="../email-copy.js"></script>
-
-
-
-    <!-- =========================
-         REVEAL ANIMATION
-         ========================= -->
-
-    <script>
-
-        const revealEls =
-            document.querySelectorAll('.reveal');
-
-
-        if ('IntersectionObserver' in window) {
-
-            const revealObserver =
-                new IntersectionObserver(
-
-                    (entries) => {
-
-                        entries.forEach(
-                            (entry, i) => {
-
-                                if (
-                                    entry.isIntersecting
-                                ) {
-
-                                    entry.target.style.transitionDelay =
-                                        (i % 3) * 60 + 'ms';
-
-                                    entry.target.classList.add(
-                                        'in-view'
-                                    );
-
-                                    revealObserver.unobserve(
-                                        entry.target
-                                    );
-
-                                }
-
-                            }
-                        );
-
-                    },
-
-                    {
-                        threshold: 0.12,
-                        rootMargin:
-                            '0px 0px -60px 0px'
-                    }
-
-                );
-
-
-            revealEls.forEach(
-                el =>
-                    revealObserver.observe(el)
-            );
-
-        }
-
-        else {
-
-            revealEls.forEach(
-                el =>
-                    el.classList.add('in-view')
-            );
-
-        }
-
-    </script>
-
-    <!-- =========================
-         SCROLL TO TOP BUTTON
-         ========================= -->
-    <script>
-        const scrollTopButton =
-            document.getElementById('scrollTopButton');
-    
-        const firstSlide =
-            document.querySelector('.case-study-slide-wrap');
-    
-        scrollTopButton.addEventListener('click', () => {
-    
-            firstSlide.scrollIntoView({
-                behavior: 'smooth',
-                block: 'start'
-            });
-    
-        });
-    </script>
-
     <script src="../button-hover.js"></script>
-
+    <script src="bloodmoon.js"></script>
 </body>
-
 </html>
